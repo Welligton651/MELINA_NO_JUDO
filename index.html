@@ -1,0 +1,2040 @@
+<!DOCTYPE html><html lang="pt-BR" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#081425">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Melina Dojô">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../images/melina_clean.png">
+  <title>Melina no Dojô — O Caminho da Faixa Preta</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brass-light': '#E5C07B',
+        'brass-mid': '#B88A44',
+        'brass-dark': '#5C431F',
+        'hydro-cyan': '#38BDF8',
+        'iqa-good': '#2DD4BF',
+        'iqa-warn': '#EAB308',
+        'iqa-critical': '#FB7185',
+        'light-primary': '#002433',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0E3A4D',
+        'light-on-primary-container': '#7DA4BA',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#62FAE3',
+        'light-on-secondary-container': '#007165',
+        'light-tertiary': '#391700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#592800',
+        'light-on-tertiary-container': '#F1812B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2D',
+        'light-surface': '#F9F9FF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-on-surface': '#111C2D',
+        'light-on-surface-variant': '#41484C',
+        'light-outline': '#72787C',
+        'light-outline-variant': '#C1C7CC',
+        'dark-primary': '#A5CCE3',
+        'dark-on-primary': '#053447',
+        'dark-primary-container': '#0E3A4D',
+        'dark-on-primary-container': '#7DA4BA',
+        'dark-secondary': '#44E2CD',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#03C6B2',
+        'dark-on-secondary-container': '#004D44',
+        'dark-tertiary': '#FFB689',
+        'dark-on-tertiary': '#512400',
+        'dark-tertiary-container': '#592800',
+        'dark-on-tertiary-container': '#F1812B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081425',
+        'dark-on-background': '#D8E3FB',
+        'dark-surface': '#081425',
+        'dark-surface-container-low': '#111C2D',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-on-surface': '#D8E3FB',
+        'dark-on-surface-variant': '#C1C7CC',
+        'dark-outline': '#8B9196',
+        'dark-outline-variant': '#41484C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '7px',
+        'md': '10px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'panel-pad': '8px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Chakra Petch"', 'sans-serif'],
+        'body': ['"Chakra Petch"', 'sans-serif'],
+        'label': ['"Press Start 2P"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'body-md': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-pixel': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'hud-autohide': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'hud-autohide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'hud-autohide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&amp;family=Cinzel:wght@700;800&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #081425;
+      color: #D8E3FB;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+    canvas {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+    .metal-hud {
+      background: linear-gradient(180deg, rgba(17,28,45,0.92) 0%, rgba(8,20,37,0.96) 100%);
+      border: 1.5px solid #B88A44;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.65), inset 0 1px 0 rgba(229,192,123,0.22);
+    }
+    .go-btn {
+      background: linear-gradient(180deg, #F1812B 0%, #C85A0E 100%);
+      border: 1.5px solid #E5C07B;
+      box-shadow: 0 4px 12px rgba(241,129,43,0.45);
+    }
+    .go-btn:hover { filter: brightness(1.1); }
+    .belt-pill {
+      transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+    }
+    .touch-zone {
+      touch-action: none;
+    }
+    @keyframes popBanner {
+      0% { opacity: 0; transform: translate(-50%, 8px) scale(0.92); }
+      18% { opacity: 1; transform: translate(-50%, 0px) scale(1.04); }
+      82% { opacity: 1; transform: translate(-50%, 0px) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -6px) scale(0.98); }
+    }
+    .move-banner-anim {
+      animation: popBanner 1.35s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="h-[1024px] md:min-h-[1024px] w-full flex items-center justify-center bg-dark-background" data-stitch-vh="h-[1024px]===h-[100dvh]|||md:min-h-[1024px]===md:min-h-screen">
+  <div id="game-shell" class="relative w-full h-[1024px] md:h-auto md:max-w-[1280px] md:aspect-video bg-dark-surface overflow-hidden border border-brass-dark shadow-2xl flex flex-col justify-between md:block pb-[env(safe-area-inset-bottom)]" data-stitch-vh="h-[1024px]===h-[100dvh]">
+    <!-- Top HUD Wrapper on Mobile & Desktop -->
+    <div class="flex flex-wrap md:flex-nowrap items-start justify-between gap-1.5 p-1.5 md:p-2 md:absolute md:inset-x-0 md:top-0 z-10 shrink-0 pointer-events-none">
+      <!-- Top-Left: Dojo Stage & Belt Progress -->
+      <header class="metal-hud pointer-events-auto hidden md:flex rounded-sm px-gutter-md py-gutter-xs flex-col gap-gutter-xs max-w-[270px]">
+        <div class="flex items-center gap-gutter-sm">
+          <span id="stage-title" class="font-headline text-brass-light font-bold tracking-wide" style="font-size:11px;">EXAME I — TATAME INICIAL</span>
+        </div>
+        <div id="stage-sub" class="font-body text-dark-on-surface-variant" style="font-size:10.5px; line-height:1.25;">
+          Use golpes de judô [Z/X/C/V] para vencer os rivais e graduar sua faixa!
+        </div>
+      </header>
+
+      <!-- Top-Center: Melina Status + Current Judo Belt Badge -->
+      <div class="metal-hud pointer-events-auto rounded-sm px-2 md:px-gutter-sm py-1 md:py-gutter-xs flex items-center gap-2 md:gap-gutter-sm whitespace-nowrap w-full md:w-auto justify-between md:justify-start">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="font-label text-brass-light" style="font-size:9px;">MELINA</span>
+          <span class="hidden lg:inline font-body text-dark-on-surface-variant" style="font-size:10px;">7 ANOS</span>
+        </div>
+        <div class="flex items-center gap-1" id="hp-pips" aria-label="Energia Vital"></div>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="font-label text-hydro-cyan" style="font-size:8px;">KI</span>
+          <div class="w-10 md:w-14 h-2 bg-dark-surface rounded-sm border border-dark-outline-variant overflow-hidden">
+            <div id="ki-bar" class="h-full bg-hydro-cyan transition-all duration-100" style="width:100%"></div>
+          </div>
+        </div>
+        <!-- Current Belt Rank Pill -->
+        <div id="belt-badge" class="belt-pill flex items-center gap-1.5 px-2 py-0.5 md:py-1 rounded-sm bg-dark-surface border border-brass-mid">
+          <span id="belt-swatch" class="inline-block w-3.5 md:w-4 h-2.5 rounded-sm border border-dark-outline" style="background:#F8FAFC;"></span>
+          <span id="belt-name" class="font-label text-dark-on-surface" style="font-size:7.5px;">FAIXA BRANCA</span>
+        </div>
+      </div>
+
+      <!-- Top-Right: Belt Ladder & Dojo Stages -->
+      <div class="metal-hud pointer-events-auto rounded-sm px-1.5 md:px-gutter-sm py-1 md:py-gutter-xs flex flex-wrap md:flex-nowrap items-center gap-1 md:gap-gutter-xs w-full md:w-auto justify-between md:justify-end">
+        <div class="flex items-center gap-1">
+          <span class="hidden lg:inline font-label text-brass-light mr-1" style="font-size:8px;">FASES:</span>
+          <button type="button" onclick="jumpStage(0)" id="st-btn-0" class="px-1.5 py-1 rounded-sm font-label border border-brass-light bg-brass-dark text-brass-light" style="font-size:8px;">I</button>
+          <button type="button" onclick="jumpStage(1)" id="st-btn-1" class="px-1.5 py-1 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant" style="font-size:8px;">II</button>
+          <button type="button" onclick="jumpStage(2)" id="st-btn-2" class="px-1.5 py-1 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant" style="font-size:8px;">III</button>
+          <button type="button" onclick="jumpStage(3)" id="st-btn-3" class="px-1.5 py-1 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant" style="font-size:8px;">IV</button>
+          <button type="button" onclick="jumpStage(4)" id="st-btn-4" class="px-1.5 py-1 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant" style="font-size:8px;">V</button>
+          <button type="button" onclick="jumpStage(5)" id="st-btn-5" class="px-1.5 py-1 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant" style="font-size:8px;">VI</button>
+        </div>
+        <div class="flex items-center gap-1">
+          <button type="button" onclick="toggleTouchControls()" id="btn-touch-toggle" class="px-1.5 py-1 rounded-sm font-label border border-hydro-cyan bg-dark-surface text-hydro-cyan whitespace-nowrap" style="font-size:7px;" title="Mostrar/ocultar controles na tela para Android/Touch">TOUCH</button>
+          <button type="button" onclick="openCoopModal()" id="btn-coop-toggle" class="px-1.5 py-1 rounded-sm font-label border border-brass-mid bg-dark-surface text-brass-light whitespace-nowrap" style="font-size:7px;" title="Modo Cooperativo no mesmo Wi-Fi (P2P)">CO-OP</button>
+          <button type="button" onclick="installWebApp()" id="btn-install-app" class="px-1.5 py-1 rounded-sm font-label border border-iqa-good bg-dark-surface text-iqa-good whitespace-nowrap" style="font-size:7px;" title="Instalar como Aplicativo Web (PWA)">INSTALAR</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 16-bit Pixel Art Isometric Canvas (640x360 logical) -->
+    <div class="relative w-full flex-1 min-h-0 flex items-center justify-center md:block md:h-full">
+      <canvas id="dojoCanvas" width="640" height="360" class="w-full max-h-full aspect-video object-contain md:h-full block"></canvas>
+    </div>
+
+    <!-- Active Judo Technique Callout Banner (Shows exact name of every golpe!) -->
+    <div id="move-callout" class="hidden absolute top-20 md:top-16 left-1/2 -translate-x-1/2 z-20 pointer-events-none">
+      <div class="metal-hud rounded-sm px-gutter-lg py-gutter-xs text-center border-2 border-brass-light">
+        <div id="move-callout-name" class="font-headline text-brass-light font-bold tracking-wider" style="font-size:15px;">IPPON-SEOI-NAGE!</div>
+        <div id="move-callout-desc" class="font-body text-iqa-good" style="font-size:11px;">Arremesso de Ombro • Golpe de Judô</div>
+      </div>
+    </div>
+
+    <!-- Belt Graduation Toast Banner -->
+    <div id="grad-banner" class="hidden absolute top-32 md:top-28 left-1/2 -translate-x-1/2 z-20 pointer-events-none">
+      <div class="metal-hud rounded-sm px-gutter-xl py-gutter-sm text-center border-2 border-iqa-good">
+        <div class="font-label text-iqa-good" style="font-size:9px;">GRADUAÇÃO CONQUISTADA!</div>
+        <div id="grad-belt-title" class="font-headline text-brass-light font-bold mt-1" style="font-size:15px;">FAIXA AMARELA</div>
+      </div>
+    </div>
+
+    <!-- Victory Modal (Faixa Preta) -->
+    <div id="victory-modal" class="metal-hud hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-sm p-gutter-lg z-30 max-w-md w-[90%] text-center flex flex-col gap-gutter-sm">
+      <div class="font-label text-iqa-good" style="font-size:10px;">IPPON DECISIVO NO DOJÔ!</div>
+      <div class="font-headline text-brass-light font-bold" style="font-size:18px;">MELINA CONQUISTOU A FAIXA PRETA!</div>
+      <p class="font-body text-dark-on-surface" style="font-size:12px;">
+        Com coragem, respeito e técnica perfeita de O-Soto-Gari, Ippon-Seoi-Nage, Tai-Otoshi e Uchi-Mata, Melina derrotou todos os rivais do dojô!
+      </p>
+      <div class="flex items-center justify-center gap-gutter-xs py-1" id="victory-belts"></div>
+      <button type="button" onclick="restartDojo()" class="go-btn mx-auto rounded-sm px-gutter-lg py-gutter-xs font-label text-dark-surface" style="font-size:9px;">TREINAR NOVAMENTE</button>
+    </div>
+
+    <!-- Co-op Wi-Fi P2P Modal -->
+    <div id="coop-modal" class="metal-hud hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-sm p-4 z-40 max-w-md w-[92%] flex flex-col gap-2.5">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <div class="font-label text-hydro-cyan" style="font-size:8px;">MODO COOPERATIVO • MESMO WI-FI (P2P)</div>
+          <div class="font-headline text-brass-light font-bold" style="font-size:15px;">JOGAR EM DUPLA NO DOJÔ</div>
+        </div>
+        <button type="button" onclick="closeCoopModal()" class="px-2 py-1 rounded-sm border border-dark-outline-variant bg-dark-surface font-label text-dark-on-surface-variant hover:text-brass-light" style="font-size:8px;">FECHAR</button>
+      </div>
+
+      <div id="coop-status-bar" class="px-2.5 py-1.5 rounded-sm bg-dark-surface border border-dark-outline-variant font-body text-dark-on-surface flex items-center justify-between" style="font-size:11px;">
+        <span>Status: <strong id="coop-status-text" class="text-brass-light">DESCONECTADO</strong></span>
+        <span id="coop-role-badge" class="font-label text-dark-on-surface-variant" style="font-size:7px;">SOLO</span>
+      </div>
+
+      <!-- Mode Tabs -->
+      <div class="grid grid-cols-2 gap-1.5">
+        <button type="button" onclick="setCoopTab(&#39;host&#39;)" id="tab-coop-host" class="px-2 py-1.5 rounded-sm font-label border border-brass-light bg-brass-dark text-brass-light" style="font-size:8px;">1. CRIAR SALA (P1)</button>
+        <button type="button" onclick="setCoopTab(&#39;guest&#39;)" id="tab-coop-guest" class="px-2 py-1.5 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant" style="font-size:8px;">2. ENTRAR NA SALA (P2)</button>
+      </div>
+
+      <!-- Host Panel -->
+      <div id="panel-coop-host" class="flex flex-col gap-2">
+        <div class="font-body text-dark-on-surface-variant" style="font-size:11px; line-height:1.3;">
+          Gere o código da sala e envie para o outro aparelho no mesmo Wi-Fi. Depois cole a resposta do parceiro abaixo.
+        </div>
+        <div class="flex gap-1.5">
+          <button type="button" onclick="coopCreateOffer()" class="go-btn rounded-sm px-2.5 py-1.5 font-label text-dark-surface whitespace-nowrap" style="font-size:7.5px;">GERAR CÓDIGO</button>
+          <input id="coop-offer-out" type="text" readonly placeholder="Código da sala aparecerá aqui..." class="flex-1 min-w-0 px-2 py-1 rounded-sm bg-dark-surface border border-dark-outline-variant text-hydro-cyan font-mono" style="font-size:10px;">
+          <button type="button" onclick="copyCoopField(&#39;coop-offer-out&#39;)" class="px-2 py-1 rounded-sm bg-dark-surface border border-hydro-cyan font-label text-hydro-cyan" style="font-size:7px;">COPIAR</button>
+        </div>
+        <div id="coop-offer-qr-wrap" class="hidden flex items-center gap-3 p-2 rounded-sm bg-dark-surface border border-hydro-cyan/60">
+          <canvas id="coop-offer-qr" width="128" height="128" class="bg-white p-1 rounded-sm shrink-0"></canvas>
+          <div class="font-body text-dark-on-surface-variant" style="font-size:11px; line-height:1.3;">
+            <strong class="text-hydro-cyan block mb-0.5">QR Code da Sala (P1)</strong>
+            Aponte a câmera do outro celular para escanear o código da sala e cole a resposta abaixo.
+          </div>
+        </div>
+        <div class="flex gap-1.5">
+          <input id="coop-answer-in" type="text" placeholder="Cole ou leia o QR de resposta do P2..." class="flex-1 min-w-0 px-2 py-1 rounded-sm bg-dark-surface border border-dark-outline-variant text-dark-on-surface font-mono" style="font-size:10px;">
+          <button type="button" onclick="startQRScan(&#39;answer&#39;)" class="px-2 py-1 rounded-sm bg-dark-surface border border-hydro-cyan font-label text-hydro-cyan whitespace-nowrap" style="font-size:7px;">LER QR</button>
+          <button type="button" onclick="coopAcceptAnswer()" class="px-2.5 py-1 rounded-sm bg-dark-surface border border-iqa-good font-label text-iqa-good whitespace-nowrap" style="font-size:7.5px;">CONECTAR</button>
+        </div>
+      </div>
+
+      <!-- Guest Panel -->
+      <div id="panel-coop-guest" class="hidden flex flex-col gap-2">
+        <div class="font-body text-dark-on-surface-variant" style="font-size:11px; line-height:1.3;">
+          Leia o QR Code ou cole o código do Jogador 1, gere sua resposta e mostre seu QR Code de volta.
+        </div>
+        <div class="flex gap-1.5">
+          <input id="coop-offer-in" type="text" placeholder="Cole ou leia o QR da sala do P1..." class="flex-1 min-w-0 px-2 py-1 rounded-sm bg-dark-surface border border-dark-outline-variant text-dark-on-surface font-mono" style="font-size:10px;">
+          <button type="button" onclick="startQRScan(&#39;offer&#39;)" class="px-2 py-1 rounded-sm bg-dark-surface border border-hydro-cyan font-label text-hydro-cyan whitespace-nowrap" style="font-size:7px;">LER QR</button>
+          <button type="button" onclick="coopJoinOffer()" class="go-btn rounded-sm px-2.5 py-1.5 font-label text-dark-surface whitespace-nowrap" style="font-size:7.5px;">GERAR</button>
+        </div>
+        <div class="flex gap-1.5">
+          <input id="coop-answer-out" type="text" readonly placeholder="Seu código de resposta aparecerá aqui..." class="flex-1 min-w-0 px-2 py-1 rounded-sm bg-dark-surface border border-dark-outline-variant text-iqa-good font-mono" style="font-size:10px;">
+          <button type="button" onclick="copyCoopField(&#39;coop-answer-out&#39;)" class="px-2 py-1 rounded-sm bg-dark-surface border border-iqa-good font-label text-iqa-good" style="font-size:7px;">COPIAR</button>
+        </div>
+        <div id="coop-answer-qr-wrap" class="hidden flex items-center gap-3 p-2 rounded-sm bg-dark-surface border border-iqa-good/60">
+          <canvas id="coop-answer-qr" width="128" height="128" class="bg-white p-1 rounded-sm shrink-0"></canvas>
+          <div class="font-body text-dark-on-surface-variant" style="font-size:11px; line-height:1.3;">
+            <strong class="text-iqa-good block mb-0.5">QR Code de Resposta (P2)</strong>
+            Mostre este QR Code para o Jogador 1 escanear ou envie o código copiado.
+          </div>
+        </div>
+      </div>
+
+      <!-- In-App Camera QR Code Reader -->
+      <div id="coop-qr-scanner" class="hidden flex flex-col gap-1.5 p-2 rounded-sm bg-dark-surface border border-hydro-cyan">
+        <div class="flex items-center justify-between">
+          <span id="coop-qr-scan-label" class="font-label text-hydro-cyan" style="font-size:7.5px;">APONTE A CÂMERA PARA O QR CODE</span>
+          <button type="button" onclick="stopQRScan()" class="px-2 py-0.5 rounded-sm bg-dark-surface border border-dark-error font-label text-dark-error" style="font-size:7px;">FECHAR</button>
+        </div>
+        <video id="coop-qr-video" playsinline autoplay muted class="w-full h-36 object-cover rounded-sm bg-dark-background border border-dark-outline-variant"></video>
+        <canvas id="coop-qr-scan-canvas" class="hidden"></canvas>
+      </div>
+
+      <div class="flex items-center justify-between pt-1 border-t border-dark-outline-variant/60">
+        <button type="button" onclick="toggleLocalCoop()" id="btn-local-coop" class="px-2 py-1 rounded-sm bg-dark-surface border border-brass-mid font-label text-brass-light" style="font-size:7px;">ATIVAR 2P LOCAL (MESMO TECLADO)</button>
+        <button type="button" onclick="disconnectCoop()" id="btn-coop-disconnect" class="hidden px-2 py-1 rounded-sm bg-dark-surface border border-dark-error font-label text-dark-error" style="font-size:7px;">DESCONECTAR</button>
+      </div>
+    </div>
+
+    <!-- Desktop Bottom-Left: Judo Techniques Hotbar (hidden when Touch Controls active) -->
+    <nav id="desktop-hotbar" class="metal-hud hidden md:flex absolute bottom-gutter-sm left-gutter-sm rounded-sm px-gutter-sm py-gutter-xs items-center gap-gutter-xs z-10" aria-label="Golpes de Judô">
+      <button type="button" onclick="castMove(0)" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface border border-dark-outline-variant hover:border-iqa-good text-left" title="O-Soto-Gari (Sem custo de Ki)">
+        <div class="font-label text-iqa-good" style="font-size:8px;">[Z] O-SOTO-GARI</div>
+        <div class="font-body text-dark-on-surface-variant" style="font-size:10px;">Ceifada Externa</div>
+      </button>
+      <button type="button" onclick="castMove(1)" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface border border-dark-outline-variant hover:border-hydro-cyan text-left" title="Ippon-Seoi-Nage (20 Ki)">
+        <div class="font-label text-hydro-cyan" style="font-size:8px;">[X] IPPON-SEOI-NAGE</div>
+        <div class="font-body text-dark-on-surface-variant" style="font-size:10px;">Arremesso de Ombro</div>
+      </button>
+      <button type="button" onclick="castMove(2)" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface border border-dark-outline-variant hover:border-brass-light text-left" title="Tai-Otoshi (30 Ki)">
+        <div class="font-label text-brass-light" style="font-size:8px;">[C] TAI-OTOSHI</div>
+        <div class="font-body text-dark-on-surface-variant" style="font-size:10px;">Queda do Corpo</div>
+      </button>
+      <button type="button" onclick="castMove(3)" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface border border-dark-outline-variant hover:border-iqa-warn text-left" title="Uchi-Mata (45 Ki)">
+        <div class="font-label text-iqa-warn" style="font-size:8px;">[V] UCHI-MATA</div>
+        <div class="font-body text-dark-on-surface-variant" style="font-size:10px;">Ceifada Interna</div>
+      </button>
+    </nav>
+
+    <!-- Desktop Bottom-Right: Roll + Advance Action Hint -->
+    <button type="button" id="btn-main-act" onclick="interactPortal()" class="go-btn hidden md:block absolute bottom-gutter-sm right-gutter-sm rounded-sm px-gutter-lg py-gutter-sm font-label text-dark-surface z-10 whitespace-nowrap" style="font-size:9px;">
+      WASD + ESPAÇO (ROLAR) • PORTAL [F]
+    </button>
+
+    <!-- Install Web App Modal (Fallback when beforeinstallprompt is not active, e.g. iOS Safari) -->
+    <div id="install-modal" class="metal-hud hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-sm p-4 z-40 max-w-sm w-[90%] flex flex-col gap-2.5 text-center">
+      <div class="font-label text-iqa-good" style="font-size:8px;">INSTALAR APLICATIVO WEB (PWA)</div>
+      <div class="font-headline text-brass-light font-bold" style="font-size:15px;">MELINA NO DOJÔ NO CELULAR</div>
+      <p class="font-body text-dark-on-surface" style="font-size:12px; line-height:1.35;">
+        <strong>Android (Chrome):</strong> toque no menu <strong>⋮</strong> e escolha <strong>Instalar aplicativo</strong> ou <strong>Adicionar à tela inicial</strong>.<br><br>
+        <strong>iPhone (Safari):</strong> toque em <strong>Compartilhar</strong> e depois em <strong>Adicionar à Tela de Início</strong>.
+      </p>
+      <button type="button" onclick="document.getElementById(&#39;install-modal&#39;).classList.add(&#39;hidden&#39;)" class="go-btn mx-auto rounded-sm px-4 py-1.5 font-label text-dark-surface" style="font-size:8px;">ENTENDI</button>
+    </div>
+
+    <!-- Android / Touch On-Screen Controls Overlay (Below canvas on mobile portrait, overlaid on landscape/tablet) -->
+    <div id="touch-controls" class="hidden shrink-0 md:absolute inset-x-0 bottom-0 p-2.5 md:p-3 flex items-end justify-between pointer-events-none z-20">
+      <!-- Left: Virtual Analog D-Pad -->
+      <div id="touch-dpad" class="touch-zone pointer-events-auto relative w-28 h-28 rounded-full metal-hud flex items-center justify-center opacity-90">
+        <div class="w-16 h-16 rounded-full border border-brass-dark/70 bg-dark-surface/60"></div>
+        <div id="touch-knob" class="absolute w-11 h-11 rounded-full bg-brass-light/85 border-2 border-dark-surface shadow-lg pointer-events-none" style="transform: translate(0px, 0px);"></div>
+      </div>
+
+      <!-- Right: Judo Technique & Roll Touch Buttons -->
+      <div class="pointer-events-auto flex flex-col items-end gap-2">
+        <div class="flex items-center gap-2">
+          <button type="button" id="btn-touch-roll" class="touch-zone metal-hud px-3 py-2 rounded-full font-label text-iqa-good border-iqa-good active:scale-95" style="font-size:8px;">ROLAR</button>
+          <button type="button" onclick="interactPortal()" id="btn-touch-portal" class="go-btn px-3 py-2 rounded-full font-label text-dark-surface active:scale-95" style="font-size:8px;">PORTAL</button>
+        </div>
+        <div class="grid grid-cols-2 gap-1.5">
+          <button type="button" onclick="castMove(0)" class="metal-hud px-2.5 py-2 rounded-sm font-label text-iqa-good active:scale-95" style="font-size:7px;">O-SOTO-GARI</button>
+          <button type="button" onclick="castMove(1)" class="metal-hud px-2.5 py-2 rounded-sm font-label text-hydro-cyan active:scale-95" style="font-size:7px;">IPPON-SEOI</button>
+          <button type="button" onclick="castMove(2)" class="metal-hud px-2.5 py-2 rounded-sm font-label text-brass-light active:scale-95" style="font-size:7px;">TAI-OTOSHI</button>
+          <button type="button" onclick="castMove(3)" class="metal-hud px-2.5 py-2 rounded-sm font-label text-iqa-warn active:scale-95" style="font-size:7px;">UCHI-MATA</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="6e7b328b73b14f72===../../images/melina_dojo_bg.jpg|||092d98c111396ca7===../../images/melina_clean.png|||29fe33c493e22a63===../../images/melina_run_clean.png|||28820f0e8e5ebe05===../../images/melina_moves_clean.png|||2a06450b394cfb2a===../../images/melina_ippon_clean.png|||aaf56796733b54f5===../../images/melina_osoto_clean.png|||790003afcf20ca68===../../images/sensei_adrielly_clean.png|||0f2a5fb3fd8de869===../../images/dojo_villains_clean.png">
+    const canvas = document.getElementById('dojoCanvas');
+    const ctx = canvas.getContext('2d');
+    const W = 640, H = 360;
+
+    // Load crisp 16-bit pixel-art assets
+    const imgs = {};
+    const manifest = {
+      bg: 'https://lh3.googleusercontent.com/aida/ALJJyrD_TsbuYvP17lLhY8UeN4ydt0EYHFKpl7JVJjJaAWMGwH4NWEDDG9a72bKT1hkNplEScRIwrmkoljw8phB8DYvFSTz7ntAablOTvi9aSMeHweF5IKy2RPkUSu5SOWGk2Ty2h0kdW9Hjj9ljlKB2SUI-RzkodgudLEhEcHiY1ht1TjMtZYfQKjIBuB8H-A3zy9e69snJ4dcytetZIzuZLV4hLTc3v9iZPS4WFvdktJuNyNXgKsjl7hE',
+      melina: 'https://lh3.googleusercontent.com/aida/ALJJyrB_k3LmWkS6qMnc8G84PTxNy7EBFcgHFZ1pREKmv9c1cY1Em3HrkJWJrxIgmVQESo_t5-IOfc4uK2SuW1rQuUyIAZptJrKJLNuDYEQuMBlBkyNCcRs0pCuSUhRqpuhtNn81c87hq18LbgbIkViPVp76pxkO6MGkvZILCNGRbiKsWXqab017xPG8HvB_VWHCub0OrJfKUCfNNIHLQecQxsh0q4jJ0ZGwonvHmtUZPTEhgfHYq88',
+      melinaRun: 'https://lh3.googleusercontent.com/aida/ALJJyrBil5e18niwWrxG7xWINNxQGDchkV5ioTRb92yMtoqaHJmC-X4JZ4e63UzxMllFIrhhr-2TbjU-M7Cgu00tYH64-zG4kZuGbak7IWjuB16QaAaf9lsZIJFxscwob_VQL2P1JqKSqUmEn-vgFwa38zLSwaJiC0w4XDeivrOTCZmPQLXEEpg6n0QYsoKojOcvSaetQ9Q0NU2SKRLoeX-BO-Yazji_LA6uYBeu4DMSN9LZzpbjLAzqbSVCKH4',
+      melinaMoves: 'https://lh3.googleusercontent.com/aida/ALJJyrA4AeHDtDphZ6iKQ8RcOixIsMz6k8F_DBeJXlKQkceRQuINO5XSO_KTJFxxyF6IDHiv9fRpMZu_dXkfoXn44eRrZjWsXUdCzPxDIGetcgCfF10Jr0m7XsMWoN5xDehDYgcVQrgRUkdwTtdCIZWax22yIAt3l99vvet-kace2q1hPN5klg1MmF4BMa5c5H-H71poswEr6v0YIuF8cNclY1bTl0vlRjEj2HlIsE-lRh7ld-6OZvJb7j57VqSQ',
+      melinaIppon: 'https://lh3.googleusercontent.com/aida/ALJJyrBf3Vk4pPFJzIwKzH99rnzxnK-Q2VPjWzSpbpG6GTBZDP4eNW2LoCALV8IH8BEeh1vGm8u-qFOHINyVvefbBhLIyFrhN89tsOuLcor89YzGsODojckltat84qY6nobWMhwbVk8eIvlMa42tsu02xRUsyf75P5TOj9m3Ks5LVbnG37AtUMm6vq81rO0fwcW1zskVf65lbCw9D4r6TfZgIntz9MwfnDNL0jAGKpSkNWWHOSZuMeXTmdfSDosz',
+      melinaOsoto: 'https://lh3.googleusercontent.com/aida/ALJJyrCrQWwjPQFgszE59302q-9U4Csb-PbY0vP_xcFVGBmQWHtNiYW7wKvn3BLP2tH7JdX2iAVwk1PuqioONyLuEFZMKMmW0FL0K2SL-JeOJDs19c9RXAASsJ1atFNNjrtnfVS3wK9cHHR2JLtFRo9VhcmdsZ4FELnHLhVQCwTJ6xxrpFhFnOxacQAy2s5sUkX-MZVV1GVifJk62aUopCPu-8l_YmEd4DcGBEEEScCiLmYy5oYNxfMHVLM2QvPiAQ',
+      sensei: 'https://lh3.googleusercontent.com/aida/ALJJyrB_RdC9yj7CcE7_KDjd2G8Hw-7zpmFBQngWywFPRfUYhR9ZfVlYGhmCL16XSWrE76Rg_zqMdl1tyeKAKdJiBsdASA4MkmrntJiT6UF1TSivqROkMQdq0ysZOIUC27lVWqo54q4c0qO6wC7RqWhWTzkWjvz80zTyImaG_EwFHEGHAFY7Rb6SbEXF0_qSS6Yj8Y23jIdFlDwM8NA5ty1macdthTTGwNsPsSY6zf1mfGsqcoDyqGtx5Ghe_O4lkjqV4w',
+      villains: 'https://lh3.googleusercontent.com/aida/ALJJyrCV3P8XRNYqj_OWe3vozxD-068H7q_0VN1TfkdRuMLXnVd7N5fthhV4ySurUyLSKXpiPgxtSjghWinR8KltatQP6ZLYmVnPGM0GYc86parbyNtFFPJmNteRw1z5zR9_GbMtLAbJ6qtU-axjylCUpVIJYvatdDbUPCmJhqu5wXxmfQ2E0uJuI4oGdia0o6zQT-5_Zy-IawxzT2BMPFDF6mH-wlrj3chT7CvW6MxCIAVdjWXLceOfY6S6aM0SPPI'
+    };
+    Object.keys(manifest).forEach(k => {
+      const im = new Image();
+      im.src = manifest[k];
+      imgs[k] = im;
+    });
+
+    // Judo Belt Progression System (7 grades from White to Black)
+    const BELTS = [
+      { name: 'FAIXA BRANCA', color: '#F8FAFC', text: '#F8FAFC' },
+      { name: 'FAIXA CINZA', color: '#94A3B8', text: '#CBD5E1' },
+      { name: 'FAIXA AMARELA', color: '#FACC15', text: '#FDE047' },
+      { name: 'FAIXA LARANJA', color: '#FB923C', text: '#FDBA74' },
+      { name: 'FAIXA VERDE', color: '#22C55E', text: '#4ADE80' },
+      { name: 'FAIXA ROXA', color: '#A855F7', text: '#C084FC' },
+      { name: 'FAIXA PRETA', color: '#1E293B', text: '#E5C07B' }
+    ];
+
+    // Judo Techniques (Every attack displays its authentic Japanese name + dedicated throw pose!)
+    const MOVES = [
+      {
+        name: 'O-SOTO-GARI!',
+        sub: 'Grande Ceifada Externa',
+        ki: 0,
+        dmg: 1,
+        range: 68,
+        knock: 24,
+        cell: 0, // melina_moves cell 0: O-Soto-Gari sweeping kick
+        color: '#2DD4BF',
+        dur: 0.52
+      },
+      {
+        name: 'IPPON-SEOI-NAGE!',
+        sub: 'Arremesso de Ombro',
+        ki: 20,
+        dmg: 2,
+        range: 78,
+        knock: 52,
+        cell: 1, // melina_moves cell 1: Ippon-Seoi-Nage shoulder throw
+        color: '#38BDF8',
+        dur: 0.58
+      },
+      {
+        name: 'TAI-OTOSHI!',
+        sub: 'Queda do Corpo (Área)',
+        ki: 30,
+        dmg: 2,
+        range: 94,
+        knock: 40,
+        cell: 2, // melina_moves cell 2: Tai-Otoshi body drop
+        color: '#E5C07B',
+        dur: 0.58
+      },
+      {
+        name: 'UCHI-MATA!',
+        sub: 'Ceifada Interna Especial',
+        ki: 45,
+        dmg: 4,
+        range: 90,
+        knock: 66,
+        cell: 3, // melina_moves cell 3: Uchi-Mata high inner-thigh reap
+        color: '#FACC15',
+        dur: 0.64
+      }
+    ];
+
+    const keys = {};
+    let time = 0;
+    let stage = 0;
+    let unlockedStage = 0;
+    let beltIndex = 0;
+    let calloutTimer = 0;
+    let gradTimer = 0;
+
+    const player = {
+      x: 205, y: 215,
+      speed: 92,
+      hp: 6, maxHp: 6,
+      ki: 100,
+      facingLeft: false,
+      atkT: 0,
+      atkMax: 0.5,
+      atkCell: 0,
+      atkColor: '#E5C07B',
+      invuln: 0,
+      walkPhase: 0,
+      isMoving: false,
+      bowT: 0,
+      ipponSeqT: 0,
+      ipponSeqSheet: 'ippon',
+      ipponTarget: null,
+      ipponImpactDone: false,
+      thrownT: 0,
+      thrownDir: 1,
+      isRolling: false,
+      rollAngle: 0
+    };
+
+    const senseiAdrielly = {
+      x: 332,
+      y: 138,
+      quoteT: 0
+    };
+
+    // Player 2 (Co-op Partner — Wi-Fi P2P or 2P Local)
+    const partner = {
+      active: false,
+      label: 'P2',
+      x: 175, y: 245,
+      speed: 92,
+      hp: 6, maxHp: 6,
+      ki: 100,
+      facingLeft: false,
+      atkT: 0,
+      atkMax: 0.5,
+      atkCell: 0,
+      atkColor: '#F1812B',
+      invuln: 0,
+      walkPhase: 0,
+      isMoving: false,
+      bowT: 0,
+      ipponSeqT: 0,
+      ipponSeqSheet: 'ippon',
+      ipponTarget: null,
+      ipponImpactDone: false,
+      thrownT: 0,
+      thrownDir: 1,
+      isRolling: false,
+      rollAngle: 0
+    };
+
+    // Co-op Wi-Fi P2P (WebRTC DataChannel — works on same Wi-Fi without external server)
+    const coop = {
+      mode: 'solo', // 'solo' | 'host' | 'guest' | 'local'
+      pc: null,
+      dc: null,
+      connected: false,
+      syncAccum: 0
+    };
+
+    function openCoopModal() {
+      document.getElementById('coop-modal').classList.remove('hidden');
+      updateCoopUI();
+    }
+    function closeCoopModal() {
+      stopQRScan();
+      document.getElementById('coop-modal').classList.add('hidden');
+    }
+    function setCoopTab(tab) {
+      stopQRScan();
+      const isHost = tab === 'host';
+      document.getElementById('panel-coop-host').classList.toggle('hidden', !isHost);
+      document.getElementById('panel-coop-guest').classList.toggle('hidden', isHost);
+      document.getElementById('tab-coop-host').className = isHost
+        ? 'px-2 py-1.5 rounded-sm font-label border border-brass-light bg-brass-dark text-brass-light'
+        : 'px-2 py-1.5 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant';
+      document.getElementById('tab-coop-guest').className = !isHost
+        ? 'px-2 py-1.5 rounded-sm font-label border border-brass-light bg-brass-dark text-brass-light'
+        : 'px-2 py-1.5 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant';
+    }
+    function encodeSDP(desc) {
+      return btoa(unescape(encodeURIComponent(JSON.stringify({ t: desc.type, s: desc.sdp }))));
+    }
+    function decodeSDP(str) {
+      const obj = JSON.parse(decodeURIComponent(escape(atob(str.trim()))));
+      return new RTCSessionDescription({ type: obj.t, sdp: obj.s });
+    }
+    function copyCoopField(id) {
+      const el = document.getElementById(id);
+      if (!el || !el.value) return;
+      el.select();
+      try {
+        navigator.clipboard.writeText(el.value);
+      } catch (e) {
+        document.execCommand('copy');
+      }
+      spawnFloatText(player.x, player.y - 44, 'CÓDIGO COPIADO!', '#62FAE3');
+    }
+    function updateCoopUI(customStatus) {
+      const stEl = document.getElementById('coop-status-text');
+      const roleEl = document.getElementById('coop-role-badge');
+      const discBtn = document.getElementById('btn-coop-disconnect');
+      const topBtn = document.getElementById('btn-coop-toggle');
+      const localBtn = document.getElementById('btn-local-coop');
+      if (coop.connected) {
+        stEl.textContent = customStatus || 'CONECTADO NO WI-FI (P2P)!';
+        stEl.className = 'text-iqa-good';
+        roleEl.textContent = coop.mode === 'host' ? 'JOGADOR 1 (HOST)' : 'JOGADOR 2 (PARCEIRO)';
+        discBtn.classList.remove('hidden');
+        topBtn.className = 'px-1.5 py-1 rounded-sm font-label border border-iqa-good bg-dark-surface text-iqa-good';
+      } else if (coop.mode === 'local') {
+        stEl.textContent = '2P LOCAL ATIVO (WASD vs SETAS)';
+        stEl.className = 'text-iqa-good';
+        roleEl.textContent = '2P LOCAL';
+        discBtn.classList.remove('hidden');
+        topBtn.className = 'px-1.5 py-1 rounded-sm font-label border border-iqa-good bg-dark-surface text-iqa-good';
+      } else {
+        stEl.textContent = customStatus || 'DESCONECTADO';
+        stEl.className = 'text-brass-light';
+        roleEl.textContent = 'SOLO';
+        discBtn.classList.add('hidden');
+        topBtn.className = 'px-1.5 py-1 rounded-sm font-label border border-brass-mid bg-dark-surface text-brass-light';
+      }
+      localBtn.textContent = coop.mode === 'local' ? 'DESATIVAR 2P LOCAL' : 'ATIVAR 2P LOCAL (MESMO TECLADO)';
+    }
+
+    function setupDataChannel(dc) {
+      coop.dc = dc;
+      dc.onopen = () => {
+        coop.connected = true;
+        partner.active = true;
+        partner.x = Math.max(105, player.x - 28);
+        partner.y = Math.min(285, player.y + 22);
+        partner.hp = partner.maxHp;
+        partner.ki = 100;
+        updateCoopUI();
+        closeCoopModal();
+        spawnBurst(partner.x, partner.y - 16, '#F1812B', 20);
+        spawnFloatText(partner.x, partner.y - 46, 'PARCEIRO NO TATAME!', '#62FAE3');
+      };
+      dc.onclose = () => {
+        disconnectCoop();
+      };
+      dc.onmessage = ev => {
+        try {
+          handleCoopMessage(JSON.parse(ev.data));
+        } catch (e) {}
+      };
+    }
+
+    function createPeer() {
+      if (coop.pc) { try { coop.pc.close(); } catch (e) {} }
+      const pc = new RTCPeerConnection({
+        iceServers: [{ urls: 'stun:stun.l.google.com:19302' }]
+      });
+      coop.pc = pc;
+      pc.onconnectionstatechange = () => {
+        if (pc.connectionState === 'disconnected' || pc.connectionState === 'failed') {
+          disconnectCoop();
+        }
+      };
+      return pc;
+    }
+
+    function waitIceComplete(pc, timeoutMs = 1100) {
+      return new Promise(resolve => {
+        if (pc.iceGatheringState === 'complete') return resolve();
+        const timer = setTimeout(resolve, timeoutMs);
+        pc.onicegatheringstatechange = () => {
+          if (pc.iceGatheringState === 'complete') {
+            clearTimeout(timer);
+            resolve();
+          }
+        };
+      });
+    }
+
+    function renderCoopQR(canvasId, wrapId, text) {
+      const wrap = document.getElementById(wrapId);
+      const cvs = document.getElementById(canvasId);
+      if (!wrap || !cvs || typeof qrcode !== 'function') return;
+      try {
+        const qr = qrcode(0, 'L');
+        qr.addData(text);
+        qr.make();
+        const count = qr.getModuleCount();
+        const size = 128;
+        const cell = size / count;
+        const c = cvs.getContext('2d');
+        c.fillStyle = '#FFFFFF';
+        c.fillRect(0, 0, size, size);
+        c.fillStyle = '#081425';
+        for (let r = 0; r < count; r++) {
+          for (let col = 0; col < count; col++) {
+            if (qr.isDark(r, col)) {
+              c.fillRect(Math.floor(col * cell), Math.floor(r * cell), Math.ceil(cell), Math.ceil(cell));
+            }
+          }
+        }
+        wrap.classList.remove('hidden');
+      } catch (e) {}
+    }
+
+    let qrStream = null;
+    let qrRaf = 0;
+    let qrTarget = null;
+
+    function stopQRScan() {
+      if (qrRaf) { cancelAnimationFrame(qrRaf); qrRaf = 0; }
+      if (qrStream) {
+        qrStream.getTracks().forEach(t => t.stop());
+        qrStream = null;
+      }
+      const box = document.getElementById('coop-qr-scanner');
+      if (box) box.classList.add('hidden');
+    }
+
+    async function startQRScan(target) {
+      stopQRScan();
+      qrTarget = target;
+      const box = document.getElementById('coop-qr-scanner');
+      const video = document.getElementById('coop-qr-video');
+      const cvs = document.getElementById('coop-qr-scan-canvas');
+      const lbl = document.getElementById('coop-qr-scan-label');
+      box.classList.remove('hidden');
+      lbl.textContent = target === 'offer' ? 'ESCANEIE O QR DA SALA (P1)' : 'ESCANEIE O QR DE RESPOSTA (P2)';
+
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        lbl.textContent = 'CÂMERA INDISPONÍVEL NESTE NAVEGADOR';
+        return;
+      }
+      try {
+        qrStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } });
+        video.srcObject = qrStream;
+        await video.play();
+        const scanCtx = cvs.getContext('2d', { willReadFrequently: true });
+        const tick = () => {
+          if (!qrStream) return;
+          if (video.readyState >= 2 && video.videoWidth > 0) {
+            cvs.width = video.videoWidth;
+            cvs.height = video.videoHeight;
+            scanCtx.drawImage(video, 0, 0, cvs.width, cvs.height);
+            if (typeof jsQR === 'function') {
+              const imgData = scanCtx.getImageData(0, 0, cvs.width, cvs.height);
+              const found = jsQR(imgData.data, cvs.width, cvs.height, { inversionAttempts: 'dontInvert' });
+              if (found && found.data) {
+                const val = found.data.trim();
+                stopQRScan();
+                if (qrTarget === 'offer') {
+                  document.getElementById('coop-offer-in').value = val;
+                  coopJoinOffer();
+                } else {
+                  document.getElementById('coop-answer-in').value = val;
+                  coopAcceptAnswer();
+                }
+                return;
+              }
+            }
+          }
+          qrRaf = requestAnimationFrame(tick);
+        };
+        qrRaf = requestAnimationFrame(tick);
+      } catch (e) {
+        lbl.textContent = 'PERMISSÃO DE CÂMERA NEGADA';
+      }
+    }
+
+    async function coopCreateOffer() {
+      try {
+        coop.mode = 'host';
+        updateCoopUI('GERANDO CÓDIGO...');
+        const pc = createPeer();
+        const dc = pc.createDataChannel('melina-coop', { ordered: false, maxRetransmits: 1 });
+        setupDataChannel(dc);
+        const offer = await pc.createOffer();
+        await pc.setLocalDescription(offer);
+        await waitIceComplete(pc);
+        const code = encodeSDP(pc.localDescription);
+        document.getElementById('coop-offer-out').value = code;
+        renderCoopQR('coop-offer-qr', 'coop-offer-qr-wrap', code);
+        updateCoopUI('AGUARDANDO RESPOSTA DO P2...');
+      } catch (e) {
+        updateCoopUI('ERRO AO GERAR CÓDIGO');
+      }
+    }
+
+    async function coopAcceptAnswer() {
+      try {
+        const raw = document.getElementById('coop-answer-in').value;
+        if (!raw || !coop.pc) return;
+        updateCoopUI('CONECTANDO AO PARCEIRO...');
+        await coop.pc.setRemoteDescription(decodeSDP(raw));
+      } catch (e) {
+        updateCoopUI('CÓDIGO INVÁLIDO');
+      }
+    }
+
+    async function coopJoinOffer() {
+      try {
+        const raw = document.getElementById('coop-offer-in').value;
+        if (!raw) return;
+        coop.mode = 'guest';
+        updateCoopUI('GERANDO RESPOSTA...');
+        const pc = createPeer();
+        pc.ondatachannel = ev => setupDataChannel(ev.channel);
+        await pc.setRemoteDescription(decodeSDP(raw));
+        const answer = await pc.createAnswer();
+        await pc.setLocalDescription(answer);
+        await waitIceComplete(pc);
+        const code = encodeSDP(pc.localDescription);
+        document.getElementById('coop-answer-out').value = code;
+        renderCoopQR('coop-answer-qr', 'coop-answer-qr-wrap', code);
+        updateCoopUI('ENVIE A RESPOSTA PARA O P1...');
+      } catch (e) {
+        updateCoopUI('CÓDIGO DA SALA INVÁLIDO');
+      }
+    }
+
+    function toggleLocalCoop() {
+      if (coop.connected) disconnectCoop();
+      if (coop.mode === 'local') {
+        coop.mode = 'solo';
+        partner.active = false;
+      } else {
+        coop.mode = 'local';
+        partner.active = true;
+        partner.x = Math.max(105, player.x - 28);
+        partner.y = Math.min(285, player.y + 22);
+        partner.hp = partner.maxHp;
+        partner.ki = 100;
+        closeCoopModal();
+        spawnBurst(partner.x, partner.y - 16, '#F1812B', 18);
+        spawnFloatText(partner.x, partner.y - 46, 'P2 NO TATAME (SETAS + 1/2/3/4)!', '#FACC15');
+      }
+      updateCoopUI();
+    }
+
+    function disconnectCoop() {
+      if (coop.dc) { try { coop.dc.close(); } catch (e) {} }
+      if (coop.pc) { try { coop.pc.close(); } catch (e) {} }
+      coop.dc = null;
+      coop.pc = null;
+      coop.connected = false;
+      coop.mode = 'solo';
+      partner.active = false;
+      updateCoopUI();
+    }
+
+    function sendCoopMsg(obj) {
+      if (coop.dc && coop.dc.readyState === 'open') {
+        try { coop.dc.send(JSON.stringify(obj)); } catch (e) {}
+      }
+    }
+
+    function handleCoopMessage(msg) {
+      if (msg.type === 'p2_state' && coop.mode === 'host') {
+        partner.x = msg.x;
+        partner.y = msg.y;
+        partner.facingLeft = msg.fl;
+        partner.isMoving = msg.mv;
+        partner.isRolling = msg.rl;
+        partner.rollAngle = msg.ra;
+        partner.walkPhase = msg.wp;
+      } else if (msg.type === 'p2_cast' && coop.mode === 'host') {
+        castMoveFor(partner, msg.idx, true);
+      } else if (msg.type === 'host_snap' && coop.mode === 'guest') {
+        if (msg.st !== stage) {
+          stage = msg.st;
+          unlockedStage = Math.max(unlockedStage, msg.ust);
+        }
+        if (msg.bi > beltIndex) {
+          beltIndex = msg.bi - 1;
+          advanceBelt();
+        }
+        if (msg.sq > 0 && senseiAdrielly.quoteT <= 0) {
+          speakMate();
+        }
+        // Sync P1 (Melina)
+        Object.assign(player, msg.p1);
+        // Sync Enemies
+        const st = stages[stage];
+        msg.en.forEach((es, i) => {
+          if (st.enemies[i]) Object.assign(st.enemies[i], es);
+        });
+        if (stage === 5 && st.enemies.every(e => e.hp <= 0) && !st.cleared) {
+          st.cleared = true;
+          showVictory();
+        }
+        updateHUD();
+      }
+    }
+
+    const particles = [];
+    const floatTexts = [];
+
+    // 6 Progressive Dojo Phases (From White Belt up to Black Belt, more rivals & harder each phase!)
+    const STAGE_TEMPLATES = [
+      {
+        title: 'FASE I — EXAME FAIXA CINZA',
+        sub: 'Derrote 2 rivais iniciais com O-Soto-Gari [Z] e Ippon-Seoi-Nage [X]!',
+        portal: { x: 545, y: 190 },
+        enemies: [
+          { name: 'Kuro Ninja', x: 385, y: 185, hp: 3, maxHp: 3, cell: 0, speed: 30 },
+          { name: 'Ryuji Novato', x: 435, y: 242, hp: 4, maxHp: 4, cell: 1, speed: 28 }
+        ]
+      },
+      {
+        title: 'FASE II — EXAME FAIXA AMARELA',
+        sub: '3 rivais mais ágeis entraram no tatame! Use combos e movimentação.',
+        portal: { x: 545, y: 190 },
+        enemies: [
+          { name: 'Kuro Veloz', x: 365, y: 175, hp: 4, maxHp: 4, cell: 0, speed: 35 },
+          { name: 'Sombra Jr.', x: 430, y: 215, hp: 4, maxHp: 4, cell: 2, speed: 34 },
+          { name: 'Ryuji Forte', x: 465, y: 255, hp: 5, maxHp: 5, cell: 1, speed: 31 }
+        ]
+      },
+      {
+        title: 'FASE III — EXAME FAIXA LARANJA',
+        sub: '3 lutadores resistentes! Desvie das investidas e encaixe o Ippon.',
+        portal: { x: 545, y: 190 },
+        enemies: [
+          { name: 'Sombra do Dojô', x: 360, y: 175, hp: 5, maxHp: 5, cell: 2, speed: 38 },
+          { name: 'Goro Valentão', x: 440, y: 215, hp: 6, maxHp: 6, cell: 1, speed: 34 },
+          { name: 'Kuro Sombra', x: 410, y: 258, hp: 5, maxHp: 5, cell: 0, speed: 40 }
+        ]
+      },
+      {
+        title: 'FASE IV — EXAME FAIXA VERDE',
+        sub: '4 adversários cercando o tatame! Use Tai-Otoshi [C] para controlar a área.',
+        portal: { x: 545, y: 190 },
+        enemies: [
+          { name: 'Ninja Elite', x: 355, y: 165, hp: 6, maxHp: 6, cell: 0, speed: 42 },
+          { name: 'Sombra Ágil', x: 435, y: 185, hp: 6, maxHp: 6, cell: 2, speed: 41 },
+          { name: 'Goro Ferro', x: 455, y: 235, hp: 7, maxHp: 7, cell: 1, speed: 36 },
+          { name: 'Tetsu', x: 375, y: 262, hp: 6, maxHp: 6, cell: 2, speed: 40 }
+        ]
+      },
+      {
+        title: 'FASE V — EXAME FAIXA ROXA',
+        sub: '4 mestres da guarda tentando aplicar Ippon em você! Hora do Uchi-Mata [V].',
+        portal: { x: 545, y: 190 },
+        enemies: [
+          { name: 'Guarda Sombra I', x: 350, y: 165, hp: 7, maxHp: 7, cell: 2, speed: 45 },
+          { name: 'Guarda Ninja', x: 425, y: 185, hp: 7, maxHp: 7, cell: 0, speed: 46 },
+          { name: 'Goro Titã', x: 465, y: 235, hp: 8, maxHp: 8, cell: 1, speed: 39 },
+          { name: 'Guarda Sombra II', x: 375, y: 262, hp: 7, maxHp: 7, cell: 2, speed: 44 }
+        ]
+      },
+      {
+        title: 'FASE VI — EXAME FINAL FAIXA PRETA',
+        sub: '5 rivais incluindo o Mestre Kage! Vença todos para conquistar a Faixa Preta!',
+        portal: { x: 545, y: 190 },
+        enemies: [
+          { name: 'Guarda Sombra I', x: 345, y: 160, hp: 7, maxHp: 7, cell: 2, speed: 46 },
+          { name: 'Guarda Ninja', x: 410, y: 175, hp: 7, maxHp: 7, cell: 0, speed: 48 },
+          { name: 'Goro Supremo', x: 435, y: 255, hp: 8, maxHp: 8, cell: 1, speed: 42 },
+          { name: 'Guarda Sombra II', x: 360, y: 265, hp: 7, maxHp: 7, cell: 2, speed: 46 },
+          { name: 'Mestre Kage', x: 485, y: 212, hp: 14, maxHp: 14, cell: 3, speed: 48, boss: true }
+        ]
+      }
+    ];
+
+    function buildStages() {
+      return STAGE_TEMPLATES.map(st => ({
+        title: st.title,
+        sub: st.sub,
+        portal: { ...st.portal },
+        enemies: st.enemies.map((e, i) => ({
+          ...e,
+          atkT: 0,
+          hitT: 0,
+          throwT: 0,
+          windupT: 0,
+          atkAnimT: 0,
+          phase: i * 0.9,
+          boss: !!e.boss,
+          graded: false
+        }))
+      }));
+    }
+    let stages = buildStages();
+
+    function showMoveCallout(move) {
+      const box = document.getElementById('move-callout');
+      document.getElementById('move-callout-name').textContent = move.name;
+      document.getElementById('move-callout-name').style.color = move.color;
+      document.getElementById('move-callout-desc').textContent = `${move.sub} • Golpe de Judô`;
+      box.classList.remove('hidden', 'move-banner-anim');
+      void box.offsetWidth;
+      box.classList.add('move-banner-anim');
+      calloutTimer = 1.35;
+    }
+
+    function spawnFloatText(x, y, text, color) {
+      floatTexts.push({ x, y, text, color, life: 1.05, maxLife: 1.05 });
+    }
+
+    function spawnBurst(x, y, color, count) {
+      for (let i = 0; i < count; i++) {
+        const a = Math.random() * Math.PI * 2;
+        const sp = 24 + Math.random() * 68;
+        particles.push({
+          x, y,
+          vx: Math.cos(a) * sp,
+          vy: Math.sin(a) * sp - 12,
+          life: 0.45 + Math.random() * 0.25,
+          maxLife: 0.7,
+          color,
+          size: 3
+        });
+      }
+    }
+
+    function advanceBelt() {
+      if (beltIndex < BELTS.length - 1) {
+        beltIndex++;
+        const b = BELTS[beltIndex];
+        const gb = document.getElementById('grad-banner');
+        document.getElementById('grad-belt-title').textContent = b.name;
+        document.getElementById('grad-belt-title').style.color = b.text;
+        gb.classList.remove('hidden');
+        gradTimer = 2.2;
+        player.bowT = 0.85;
+        player.hp = Math.min(player.maxHp, player.hp + 1);
+        spawnBurst(player.x, player.y - 24, b.color, 26);
+        spawnFloatText(player.x, player.y - 54, `SUBIU: ${b.name}!`, b.text);
+        playBeltFanfare();
+        updateHUD();
+      }
+    }
+
+    // Dojo Sound Engine (Web Audio API tatami impacts + Sensei Adrielly "Matê!" voice)
+    let audioCtx = null;
+    function ensureAudio() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+    }
+    window.addEventListener('pointerdown', ensureAudio, { passive: true });
+    window.addEventListener('keydown', ensureAudio, { passive: true });
+
+    function playSwish() {
+      ensureAudio();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const bufSize = audioCtx.sampleRate * 0.12;
+      const buf = audioCtx.createBuffer(1, bufSize, audioCtx.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < bufSize; i++) {
+        data[i] = (Math.random() * 2 - 1) * (1 - i / bufSize);
+      }
+      const noise = audioCtx.createBufferSource();
+      noise.buffer = buf;
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = 'bandpass';
+      filter.frequency.setValueAtTime(900, now);
+      filter.frequency.exponentialRampToValueAtTime(320, now + 0.12);
+      const gain = audioCtx.createGain();
+      gain.gain.setValueAtTime(0.18, now);
+      gain.gain.exponentialRampToValueAtTime(0.01, now + 0.12);
+      noise.connect(filter);
+      filter.connect(gain);
+      gain.connect(audioCtx.destination);
+      noise.start(now);
+    }
+
+    function playTatamiSlam(heavy = false) {
+      ensureAudio();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      // Deep foam-mat thud
+      const osc = audioCtx.createOscillator();
+      const gOsc = audioCtx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(heavy ? 115 : 95, now);
+      osc.frequency.exponentialRampToValueAtTime(28, now + (heavy ? 0.28 : 0.18));
+      gOsc.gain.setValueAtTime(heavy ? 0.55 : 0.35, now);
+      gOsc.gain.exponentialRampToValueAtTime(0.001, now + (heavy ? 0.30 : 0.20));
+      osc.connect(gOsc);
+      gOsc.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + (heavy ? 0.32 : 0.22));
+
+      // Crisp tatami slap noise burst
+      const dur = heavy ? 0.16 : 0.10;
+      const buf = audioCtx.createBuffer(1, Math.floor(audioCtx.sampleRate * dur), audioCtx.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < data.length; i++) {
+        data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / data.length, 1.8);
+      }
+      const noise = audioCtx.createBufferSource();
+      noise.buffer = buf;
+      const lp = audioCtx.createBiquadFilter();
+      lp.type = 'lowpass';
+      lp.frequency.setValueAtTime(heavy ? 650 : 500, now);
+      const gNoise = audioCtx.createGain();
+      gNoise.gain.setValueAtTime(heavy ? 0.42 : 0.25, now);
+      gNoise.gain.exponentialRampToValueAtTime(0.001, now + dur);
+      noise.connect(lp);
+      lp.connect(gNoise);
+      gNoise.connect(audioCtx.destination);
+      noise.start(now);
+    }
+
+    function playBeltFanfare() {
+      ensureAudio();
+      if (!audioCtx) return;
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((freq, i) => {
+        const now = audioCtx.currentTime + i * 0.09;
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(freq, now);
+        g.gain.setValueAtTime(0.08, now);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+        osc.connect(g);
+        g.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.20);
+      });
+    }
+
+    function speakMate() {
+      senseiAdrielly.quoteT = 2.6;
+    }
+
+    function updateHUD() {
+      const st = stages[stage];
+      document.getElementById('stage-title').textContent = st.title;
+      document.getElementById('stage-sub').textContent = st.sub;
+
+      const hpWrap = document.getElementById('hp-pips');
+      hpWrap.innerHTML = '';
+      for (let i = 0; i < player.maxHp; i++) {
+        const d = document.createElement('span');
+        d.className = `inline-block w-2.5 h-3 rounded-sm ${i < player.hp ? 'bg-iqa-good' : 'bg-dark-surface border border-dark-outline-variant'}`;
+        hpWrap.appendChild(d);
+      }
+
+      document.getElementById('ki-bar').style.width = `${Math.round(player.ki)}%`;
+
+      const b = BELTS[beltIndex];
+      document.getElementById('belt-swatch').style.background = b.color;
+      document.getElementById('belt-name').textContent = b.name;
+      document.getElementById('belt-name').style.color = b.text;
+
+      for (let i = 0; i < 6; i++) {
+        const btn = document.getElementById(`st-btn-${i}`);
+        if (i === stage) {
+          btn.className = 'px-1.5 py-1 rounded-sm font-label border border-brass-light bg-brass-dark text-brass-light';
+        } else if (i <= unlockedStage) {
+          btn.className = 'px-1.5 py-1 rounded-sm font-label border border-iqa-good bg-dark-surface text-iqa-good';
+        } else {
+          btn.className = 'px-1.5 py-1 rounded-sm font-label border border-dark-outline-variant bg-dark-surface text-dark-on-surface-variant';
+        }
+      }
+
+      const cleared = st.enemies.every(e => e.hp <= 0);
+      const actBtn = document.getElementById('btn-main-act');
+      if (cleared && stage < 5) {
+        actBtn.textContent = 'PRÓXIMA FASE [F]';
+      } else if (cleared && stage === 5) {
+        actBtn.textContent = 'FAIXA PRETA CONQUISTADA!';
+      } else {
+        actBtn.textContent = 'MOVER: WASD • GOLPES: Z/X/C/V';
+      }
+    }
+
+    function castMove(idx) {
+      if (coop.mode === 'guest') {
+        castMoveFor(partner, idx, false);
+        sendCoopMsg({ type: 'p2_cast', idx });
+      } else {
+        castMoveFor(player, idx, false);
+      }
+    }
+
+    function castMoveFor(actor, idx, isRemote) {
+      if (actor.atkT > 0 || actor.ipponSeqT > 0 || actor.thrownT > 0) return;
+      const move = MOVES[idx];
+      if (!isRemote && actor.ki < move.ki) {
+        spawnFloatText(actor.x, actor.y - 42, 'KI INSUFICIENTE!', '#FB7185');
+        return;
+      }
+      if (!isRemote) actor.ki -= move.ki;
+      actor.atkT = move.dur;
+      actor.atkMax = move.dur;
+      actor.atkCell = move.cell;
+      actor.atkColor = move.color;
+      showMoveCallout(move);
+      playSwish();
+      spawnFloatText(actor.x, actor.y - 48, move.name, move.color);
+
+      // Lunge slightly forward
+      const dir = actor.facingLeft ? -1 : 1;
+      actor.x = Math.max(95, Math.min(540, actor.x + dir * 12));
+      spawnBurst(actor.x + dir * 18, actor.y - 16, move.color, 12);
+
+      // Guest doesn't resolve authoritative enemy HP locally; Host does
+      if (coop.mode === 'guest' && actor === partner && !isRemote) {
+        updateHUD();
+        return;
+      }
+
+      const st = stages[stage];
+      let hitAny = false;
+      let seqTriggered = false;
+      st.enemies.forEach(en => {
+        if (en.hp <= 0) return;
+        const dist = Math.hypot(en.x - actor.x, (en.y - actor.y) * 1.35);
+        if (dist <= move.range) {
+          hitAny = true;
+          const bonus = beltIndex >= 4 ? 1 : 0;
+          en.hp = Math.max(0, en.hp - (move.dmg + bonus));
+          en.hitT = 0.28;
+          en.windupT = 0;
+          const pushDir = en.x >= actor.x ? 1 : -1;
+
+          // Trigger 4-frame sequence for O-Soto-Gari (idx 0), Ippon-Seoi-Nage (idx 1), Uchi-Mata (idx 3), or KO
+          if (!seqTriggered && (idx === 0 || idx === 1 || idx === 3 || en.hp <= 0)) {
+            seqTriggered = true;
+            actor.ipponSeqT = 0.96;
+            actor.ipponSeqSheet = (idx === 0) ? 'osoto' : 'ippon';
+            actor.ipponTarget = en;
+            actor.ipponImpactDone = false;
+            actor.atkT = 0;
+            actor.facingLeft = (en.x < actor.x);
+            en.x = Math.max(120, Math.min(545, actor.x + (actor.facingLeft ? -26 : 26)));
+            en.y = actor.y;
+          } else {
+            en.throwT = 0.45;
+            en.throwDir = pushDir;
+            en.x = Math.max(120, Math.min(545, en.x + pushDir * move.knock));
+            playTatamiSlam(false);
+            spawnBurst(en.x, en.y - 20, move.color, 14);
+            spawnFloatText(en.x, en.y - 48, `IPPON! -${move.dmg + bonus}`, '#F8FAFC');
+          }
+
+          if (en.hp <= 0 && !en.graded) {
+            en.graded = true;
+            spawnBurst(en.x, en.y - 18, '#E5C07B', 20);
+          }
+        }
+      });
+
+      if (hitAny) {
+        checkStageComplete();
+      }
+      updateHUD();
+    }
+
+    function checkStageComplete() {
+      const st = stages[stage];
+      if (st.enemies.every(e => e.hp <= 0) && !st.cleared) {
+        st.cleared = true;
+        speakMate();
+        advanceBelt();
+        if (stage < 5 && unlockedStage < stage + 1) {
+          unlockedStage = stage + 1;
+        }
+        if (stage === 5) {
+          showVictory();
+        }
+      }
+    }
+
+    function showVictory() {
+      const vb = document.getElementById('victory-belts');
+      vb.innerHTML = '';
+      BELTS.forEach(b => {
+        const pill = document.createElement('span');
+        pill.className = 'inline-block w-6 h-3 rounded-sm border border-brass-light';
+        pill.style.background = b.color;
+        pill.title = b.name;
+        vb.appendChild(pill);
+      });
+      document.getElementById('victory-modal').classList.remove('hidden');
+    }
+
+    function interactPortal() {
+      const st = stages[stage];
+      const cleared = st.enemies.every(e => e.hp <= 0);
+      if (!cleared) {
+        spawnFloatText(player.x, player.y - 45, 'DERROTE OS RIVAIS PRIMEIRO!', '#EAB308');
+        return;
+      }
+      if (stage < 5) {
+        jumpStage(stage + 1);
+      }
+    }
+
+    function jumpStage(idx) {
+      if (coop.mode === 'guest') {
+        spawnFloatText(partner.x, partner.y - 45, 'O P1 CONTROLA A FASE!', '#38BDF8');
+        return;
+      }
+      if (idx > unlockedStage) {
+        spawnFloatText(player.x, player.y - 45, 'VENÇA A FASE ATUAL!', '#FB7185');
+        return;
+      }
+      stage = idx;
+      player.x = 195;
+      player.y = 215;
+      player.hp = player.maxHp;
+      player.ki = 100;
+      if (partner.active) {
+        partner.x = 165;
+        partner.y = 242;
+        partner.hp = partner.maxHp;
+        partner.ki = 100;
+      }
+      updateHUD();
+    }
+
+    function restartDojo() {
+      document.getElementById('victory-modal').classList.add('hidden');
+      stages = buildStages();
+      stage = 0;
+      unlockedStage = 0;
+      beltIndex = 0;
+      player.x = 205;
+      player.y = 215;
+      player.hp = player.maxHp;
+      player.ki = 100;
+      if (partner.active) {
+        partner.x = 175;
+        partner.y = 245;
+        partner.hp = partner.maxHp;
+        partner.ki = 100;
+      }
+      updateHUD();
+    }
+
+    // Android / Touch Controls State & Auto-Detection
+    let touchEnabled = false;
+    let touchRollHeld = false;
+    const joyVec = { x: 0, y: 0 };
+
+    function setTouchControls(on) {
+      touchEnabled = on;
+      const tc = document.getElementById('touch-controls');
+      const dh = document.getElementById('desktop-hotbar');
+      const bm = document.getElementById('btn-main-act');
+      const tt = document.getElementById('btn-touch-toggle');
+      if (on) {
+        tc.classList.remove('hidden');
+        dh.classList.add('md:hidden');
+        bm.classList.add('md:hidden');
+        tt.className = 'px-1.5 py-1 rounded-sm font-label border border-iqa-good bg-dark-surface text-iqa-good ml-1';
+      } else {
+        tc.classList.add('hidden');
+        dh.classList.remove('md:hidden');
+        bm.classList.remove('md:hidden');
+        tt.className = 'px-1.5 py-1 rounded-sm font-label border border-hydro-cyan bg-dark-surface text-hydro-cyan ml-1';
+      }
+    }
+
+    function toggleTouchControls() {
+      setTouchControls(!touchEnabled);
+    }
+
+    // Auto-enable on Android, mobile viewports, or touch devices
+    if (/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) || 'ontouchstart' in window || window.innerWidth <= 900) {
+      setTouchControls(true);
+    }
+
+    // Virtual Analog D-Pad (Pointer + Touch)
+    const dpadEl = document.getElementById('touch-dpad');
+    const knobEl = document.getElementById('touch-knob');
+    let dpadActive = false;
+    function updateJoyFromClient(cx, cy) {
+      const rect = dpadEl.getBoundingClientRect();
+      const centerX = rect.left + rect.width / 2;
+      const centerY = rect.top + rect.height / 2;
+      const maxR = rect.width * 0.36;
+      let vx = cx - centerX;
+      let vy = cy - centerY;
+      const dist = Math.hypot(vx, vy);
+      if (dist > maxR) {
+        vx = (vx / dist) * maxR;
+        vy = (vy / dist) * maxR;
+      }
+      knobEl.style.transform = `translate(${Math.round(vx)}px, ${Math.round(vy)}px)`;
+      joyVec.x = dist > 6 ? vx / maxR : 0;
+      joyVec.y = dist > 6 ? vy / maxR : 0;
+    }
+    function resetJoy() {
+      dpadActive = false;
+      joyVec.x = 0;
+      joyVec.y = 0;
+      knobEl.style.transform = 'translate(0px, 0px)';
+    }
+    dpadEl.addEventListener('pointerdown', e => { dpadActive = true; dpadEl.setPointerCapture(e.pointerId); updateJoyFromClient(e.clientX, e.clientY); });
+    dpadEl.addEventListener('pointermove', e => { if (dpadActive) updateJoyFromClient(e.clientX, e.clientY); });
+    dpadEl.addEventListener('pointerup', resetJoy);
+    dpadEl.addEventListener('pointercancel', resetJoy);
+
+    const rollBtn = document.getElementById('btn-touch-roll');
+    rollBtn.addEventListener('pointerdown', e => { e.preventDefault(); touchRollHeld = true; });
+    rollBtn.addEventListener('pointerup', () => { touchRollHeld = false; });
+    rollBtn.addEventListener('pointercancel', () => { touchRollHeld = false; });
+
+    window.addEventListener('keydown', e => {
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      if (e.code === 'Space') {
+        e.preventDefault();
+        keys['space'] = true;
+      }
+      const k = e.key.toLowerCase();
+      keys[k] = true;
+      if (k === 'z') castMove(0);
+      if (k === 'x') castMove(1);
+      if (k === 'c') castMove(2);
+      if (k === 'v') castMove(3);
+      if (k === 'f') interactPortal();
+      if (coop.mode === 'local' && partner.active) {
+        if (k === '1') castMoveFor(partner, 0, false);
+        if (k === '2') castMoveFor(partner, 1, false);
+        if (k === '3') castMoveFor(partner, 2, false);
+        if (k === '4') castMoveFor(partner, 3, false);
+      }
+    });
+    window.addEventListener('keyup', e => {
+      if (e.code === 'Space') keys['space'] = false;
+      keys[e.key.toLowerCase()] = false;
+    });
+
+    function stepActor(actor, dx, dy, wantRoll, dt) {
+      actor.isRolling = false;
+      if (actor.ipponSeqT > 0) {
+        actor.ipponSeqT -= dt;
+        if (actor.ipponSeqT <= 0.24 && !actor.ipponImpactDone) {
+          actor.ipponImpactDone = true;
+          const dir = actor.facingLeft ? -1 : 1;
+          const slamX = actor.x + dir * 24;
+          playTatamiSlam(true);
+          spawnBurst(slamX, actor.y, '#E5C07B', 22);
+          spawnBurst(slamX, actor.y, '#38BDF8', 12);
+          spawnFloatText(slamX, actor.y - 46, 'IPPON NO CHÃO!', '#FACC15');
+          if (actor.ipponTarget && actor.ipponTarget.hp > 0) {
+            actor.ipponTarget.x = Math.max(120, Math.min(545, slamX + dir * 20));
+          }
+        }
+        if (actor.ipponSeqT <= 0) actor.ipponTarget = null;
+      } else if (actor.thrownT > 0) {
+        actor.thrownT -= dt;
+        actor.x = Math.max(95, Math.min(545, actor.x + actor.thrownDir * 68 * dt));
+      } else if (Math.hypot(dx, dy) > 0.05) {
+        const len = Math.hypot(dx, dy);
+        dx /= len; dy /= len;
+        if (dx < -0.1) actor.facingLeft = true;
+        if (dx > 0.1) actor.facingLeft = false;
+
+        const speedMult = wantRoll ? 1.75 : 1.0;
+        actor.x = Math.max(95, Math.min(545, actor.x + dx * actor.speed * speedMult * dt));
+        actor.y = Math.max(135, Math.min(295, actor.y + dy * actor.speed * 0.68 * speedMult * dt));
+
+        if (wantRoll) {
+          actor.isRolling = true;
+          actor.rollAngle += (actor.facingLeft ? -1 : 1) * dt * 16;
+          actor.invuln = Math.max(actor.invuln, 0.12);
+          if (Math.random() < 0.45) {
+            particles.push({
+              x: actor.x + (actor.facingLeft ? 8 : -8),
+              y: actor.y + (Math.random() - 0.5) * 4,
+              vx: (actor.facingLeft ? 22 : -22),
+              vy: -6 - Math.random() * 6,
+              life: 0.28, maxLife: 0.28,
+              color: Math.random() > 0.4 ? '#38BDF8' : '#E5C07B',
+              size: 2
+            });
+          }
+        } else {
+          actor.rollAngle = 0;
+          const prevStep = Math.floor(actor.walkPhase);
+          actor.walkPhase += dt * 11;
+          actor.isMoving = true;
+          if (Math.floor(actor.walkPhase) !== prevStep && Math.floor(actor.walkPhase) % 2 === 0) {
+            particles.push({
+              x: actor.x + (actor.facingLeft ? 6 : -6),
+              y: actor.y + 1,
+              vx: (actor.facingLeft ? 12 : -12),
+              vy: -5 - Math.random() * 5,
+              life: 0.25, maxLife: 0.25,
+              color: '#E5C07B', size: 2
+            });
+          }
+        }
+      } else {
+        actor.isMoving = false;
+        actor.walkPhase = 0;
+        actor.rollAngle = 0;
+      }
+
+      actor.ki = Math.min(100, actor.ki + dt * 11);
+      if (actor.atkT > 0) actor.atkT -= dt;
+      if (actor.invuln > 0) actor.invuln -= dt;
+      if (actor.bowT > 0) actor.bowT -= dt;
+    }
+
+    function update(dt) {
+      time += dt;
+      if (calloutTimer > 0) {
+        calloutTimer -= dt;
+        if (calloutTimer <= 0) document.getElementById('move-callout').classList.add('hidden');
+      }
+      if (gradTimer > 0) {
+        gradTimer -= dt;
+        if (gradTimer <= 0) document.getElementById('grad-banner').classList.add('hidden');
+      }
+
+      let dx = joyVec.x, dy = joyVec.y;
+      if (coop.mode === 'local') {
+        if (keys['w']) dy -= 1;
+        if (keys['s']) dy += 1;
+        if (keys['a']) dx -= 1;
+        if (keys['d']) dx += 1;
+      } else {
+        if (keys['w'] || keys['arrowup']) dy -= 1;
+        if (keys['s'] || keys['arrowdown']) dy += 1;
+        if (keys['a'] || keys['arrowleft']) dx -= 1;
+        if (keys['d'] || keys['arrowright']) dx += 1;
+      }
+      const wantRoll = !!(keys['space'] || touchRollHeld);
+
+      if (coop.mode === 'guest') {
+        // Guest drives partner locally and sends state to Host
+        stepActor(partner, dx, dy, wantRoll, dt);
+        if (player.atkT > 0) player.atkT -= dt;
+        if (player.ipponSeqT > 0) player.ipponSeqT -= dt;
+        coop.syncAccum += dt;
+        if (coop.syncAccum >= 0.033) {
+          coop.syncAccum = 0;
+          sendCoopMsg({
+            type: 'p2_state',
+            x: Math.round(partner.x * 10) / 10,
+            y: Math.round(partner.y * 10) / 10,
+            fl: partner.facingLeft,
+            mv: partner.isMoving,
+            rl: partner.isRolling,
+            ra: Math.round(partner.rollAngle * 100) / 100,
+            wp: Math.round(partner.walkPhase * 100) / 100
+          });
+        }
+      } else {
+        stepActor(player, dx, dy, wantRoll, dt);
+        if (coop.mode === 'local' && partner.active) {
+          let p2dx = 0, p2dy = 0;
+          if (keys['arrowup']) p2dy -= 1;
+          if (keys['arrowdown']) p2dy += 1;
+          if (keys['arrowleft']) p2dx -= 1;
+          if (keys['arrowright']) p2dx += 1;
+          stepActor(partner, p2dx, p2dy, !!keys['enter'], dt);
+        } else if (partner.active) {
+          if (partner.atkT > 0) partner.atkT -= dt;
+          if (partner.invuln > 0) partner.invuln -= dt;
+          if (partner.thrownT > 0) {
+            partner.thrownT -= dt;
+            partner.x = Math.max(95, Math.min(545, partner.x + partner.thrownDir * 68 * dt));
+          }
+          if (partner.ipponSeqT > 0) {
+            stepActor(partner, 0, 0, false, dt);
+          }
+        }
+      }
+
+      if (senseiAdrielly.quoteT > 0) senseiAdrielly.quoteT -= dt;
+
+      const st = stages[stage];
+      if (coop.mode !== 'guest') {
+        st.enemies.forEach(en => {
+          if (en.hp <= 0) return;
+          if ((player.ipponSeqT > 0 && player.ipponTarget === en) || (partner.active && partner.ipponSeqT > 0 && partner.ipponTarget === en)) return;
+          en.phase += dt * 2.5;
+          if (en.hitT > 0) en.hitT -= dt;
+          if (en.atkT > 0) en.atkT -= dt;
+          if (en.atkAnimT > 0) en.atkAnimT -= dt;
+          if (en.throwT > 0) {
+            en.throwT -= dt;
+            return;
+          }
+
+          // Target nearest active player (Melina or P2 Partner)
+          let target = player;
+          let dist = Math.hypot(player.x - en.x, player.y - en.y);
+          if (partner.active) {
+            const d2 = Math.hypot(partner.x - en.x, partner.y - en.y);
+            if (d2 < dist) {
+              target = partner;
+              dist = d2;
+            }
+          }
+          en.isRunning = false;
+
+          // Windup telegraph before executing rival strike or Ippon grab!
+          if (en.windupT > 0) {
+            en.windupT -= dt;
+            if (en.windupT <= 0) {
+              en.atkAnimT = 0.28;
+              en.atkT = 1.25;
+              const lx = (target.x - en.x) / (dist || 1);
+              const ly = (target.y - en.y) / (dist || 1);
+              en.x = Math.max(105, Math.min(545, en.x + lx * 14));
+              en.y = Math.max(135, Math.min(295, en.y + ly * 8));
+
+              if (dist <= 46 && target.invuln <= 0 && target.ipponSeqT <= 0) {
+                target.hp = Math.max(1, target.hp - 1);
+                target.invuln = 1.05;
+                en.grabCount = (en.grabCount || 0) + 1;
+                if (en.grabCount % 2 === 0 || en.boss) {
+                  target.thrownT = 0.45;
+                  target.thrownDir = target.x >= en.x ? 1 : -1;
+                  spawnBurst(target.x, target.y - 16, '#FB7185', 14);
+                  spawnFloatText(target.x, target.y - 46, 'IPPON DO RIVAL!', '#FB7185');
+                } else {
+                  spawnBurst(target.x, target.y - 16, '#FB7185', 10);
+                  spawnFloatText(target.x, target.y - 42, 'GOLPE DO RIVAL!', '#FB7185');
+                }
+              }
+            }
+            return;
+          }
+
+          if (dist > 36) {
+            en.isRunning = true;
+            en.runPhase = (en.runPhase || 0) + dt * 10;
+            en.x += ((target.x - en.x) / dist) * (en.speed * 1.15) * dt;
+            en.y += ((target.y - en.y) / dist) * (en.speed * 0.78) * dt;
+            if (Math.random() < 0.08) {
+              particles.push({
+                x: en.x, y: en.y + 1,
+                vx: (en.x >= target.x ? 10 : -10),
+                vy: -4,
+                life: 0.22, maxLife: 0.22,
+                color: '#94A3B8', size: 2
+              });
+            }
+          } else if (en.atkT <= 0 && target.ipponSeqT <= 0) {
+            en.windupT = 0.34;
+            spawnFloatText(en.x, en.y - 54, '!', '#FACC15');
+          }
+        });
+
+        // Auto-enter unlocked portal if standing near the dojo archway
+        if (st.enemies.every(e => e.hp <= 0) && stage < 5) {
+          if (Math.hypot(player.x - st.portal.x, player.y - st.portal.y) < 34) {
+            jumpStage(stage + 1);
+          }
+        }
+
+        // Host broadcasts snapshot to Guest (~20Hz)
+        if (coop.mode === 'host' && coop.connected) {
+          coop.syncAccum += dt;
+          if (coop.syncAccum >= 0.05) {
+            coop.syncAccum = 0;
+            sendCoopMsg({
+              type: 'host_snap',
+              st: stage,
+              ust: unlockedStage,
+              bi: beltIndex,
+              sq: senseiAdrielly.quoteT > 2.2 ? 1 : 0,
+              p1: {
+                x: Math.round(player.x * 10) / 10,
+                y: Math.round(player.y * 10) / 10,
+                hp: player.hp,
+                facingLeft: player.facingLeft,
+                isMoving: player.isMoving,
+                isRolling: player.isRolling,
+                rollAngle: Math.round(player.rollAngle * 100) / 100,
+                walkPhase: Math.round(player.walkPhase * 100) / 100,
+                atkT: Math.round(player.atkT * 100) / 100,
+                atkMax: player.atkMax,
+                atkCell: player.atkCell,
+                atkColor: player.atkColor,
+                ipponSeqT: Math.round(player.ipponSeqT * 100) / 100,
+                ipponSeqSheet: player.ipponSeqSheet
+              },
+              en: st.enemies.map(e => ({
+                x: Math.round(e.x * 10) / 10,
+                y: Math.round(e.y * 10) / 10,
+                hp: e.hp,
+                hitT: Math.round(e.hitT * 100) / 100,
+                throwT: Math.round(e.throwT * 100) / 100,
+                windupT: Math.round(e.windupT * 100) / 100,
+                atkAnimT: Math.round(e.atkAnimT * 100) / 100,
+                isRunning: !!e.isRunning,
+                runPhase: Math.round((e.runPhase || 0) * 100) / 100
+              }))
+            });
+          }
+        }
+      }
+
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx * dt;
+        p.y += p.vy * dt;
+        p.life -= dt;
+        if (p.life <= 0) particles.splice(i, 1);
+      }
+
+      for (let i = floatTexts.length - 1; i >= 0; i--) {
+        const ft = floatTexts[i];
+        ft.y -= 18 * dt;
+        ft.life -= dt;
+        if (ft.life <= 0) floatTexts.splice(i, 1);
+      }
+
+      document.getElementById('ki-bar').style.width = `${Math.round(player.ki)}%`;
+      updateHUD();
+    }
+
+    function render() {
+      ctx.clearRect(0, 0, W, H);
+
+      // 1. Dojo Diorama Background
+      if (imgs.bg && imgs.bg.complete && imgs.bg.naturalWidth > 0) {
+        ctx.drawImage(imgs.bg, 0, 0, W, H);
+      } else {
+        ctx.fillStyle = '#081425';
+        ctx.fillRect(0, 0, W, H);
+      }
+
+      // 2. Dojo Archway Portal Indicator (Locked until wave cleared)
+      const st = stages[stage];
+      const cleared = st.enemies.every(e => e.hp <= 0);
+      if (stage < 5) {
+        const px = st.portal.x, py = st.portal.y;
+        const pulse = 0.5 + 0.5 * Math.sin(time * 5);
+        ctx.save();
+        ctx.strokeStyle = cleared ? `rgba(45, 212, 191, ${0.65 + pulse * 0.35})` : 'rgba(251, 113, 133, 0.55)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.ellipse(px, py + 4, 20, 10, 0, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.fillStyle = cleared ? '#053447' : '#391700';
+        ctx.fillRect(px - 36, py - 34, 72, 13);
+        ctx.strokeStyle = cleared ? '#2DD4BF' : '#FB7185';
+        ctx.lineWidth = 1;
+        ctx.strokeRect(px - 36, py - 34, 72, 13);
+        ctx.fillStyle = cleared ? '#62FAE3' : '#FFB4AB';
+        ctx.font = 'bold 7px "Press Start 2P", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(cleared ? 'PORTAL LIVRE' : 'BLOQUEADO', px, py - 25);
+        ctx.restore();
+      }
+
+      // 3. Y-Sorted Characters
+      const queue = [];
+
+      // Sensei Adrielly in white kimono (corner of dojo)
+      queue.push({
+        y: senseiAdrielly.y,
+        fn: () => {
+          ctx.fillStyle = 'rgba(0,0,0,0.36)';
+          ctx.beginPath();
+          ctx.ellipse(senseiAdrielly.x, senseiAdrielly.y + 2, 13, 6, 0, 0, Math.PI * 2);
+          ctx.fill();
+          if (imgs.sensei && imgs.sensei.complete && imgs.sensei.naturalWidth > 0) {
+            ctx.drawImage(imgs.sensei, 0, 0, 128, 128, Math.round(senseiAdrielly.x - 26), Math.round(senseiAdrielly.y - 50), 52, 52);
+          }
+          ctx.fillStyle = 'rgba(8, 20, 37, 0.85)';
+          ctx.fillRect(senseiAdrielly.x - 38, senseiAdrielly.y - 59, 76, 10);
+          ctx.strokeStyle = '#E5C07B';
+          ctx.lineWidth = 1;
+          ctx.strokeRect(senseiAdrielly.x - 38, senseiAdrielly.y - 59, 76, 10);
+          ctx.fillStyle = '#F8FAFC';
+          ctx.font = 'bold 5.5px "Press Start 2P", monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText('SENSEI ADRIELLY', senseiAdrielly.x, senseiAdrielly.y - 52);
+          if (senseiAdrielly.quoteT > 0) {
+            ctx.fillStyle = '#053447';
+            ctx.fillRect(senseiAdrielly.x - 32, senseiAdrielly.y - 76, 64, 14);
+            ctx.strokeStyle = '#2DD4BF';
+            ctx.lineWidth = 1.5;
+            ctx.strokeRect(senseiAdrielly.x - 32, senseiAdrielly.y - 76, 64, 14);
+            ctx.fillStyle = '#62FAE3';
+            ctx.font = 'bold 8px "Press Start 2P", monospace';
+            ctx.fillText('MATÊ!', senseiAdrielly.x, senseiAdrielly.y - 66);
+          }
+        }
+      });
+
+      st.enemies.forEach(en => {
+        if (en.hp <= 0) return;
+        if ((player.ipponSeqT > 0 && player.ipponTarget === en) || (partner.active && partner.ipponSeqT > 0 && partner.ipponTarget === en)) return;
+        queue.push({
+          y: en.y,
+          fn: () => {
+            const scale = en.boss ? 1.24 : 1.0;
+            ctx.fillStyle = 'rgba(0,0,0,0.42)';
+            ctx.beginPath();
+            ctx.ellipse(en.x, en.y + 2, 15 * scale, 7 * scale, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            const im = imgs.villains;
+            if (im && im.complete && im.naturalWidth > 0) {
+              const sx = (en.cell % 2) * 128;
+              const sy = Math.floor(en.cell / 2) * 128;
+              const sz = Math.round(54 * scale);
+              let lift = 0;
+              let rot = 0;
+              if (en.throwT > 0) {
+                const tp = 1 - (en.throwT / 0.45);
+                lift = Math.sin(tp * Math.PI) * 18;
+                rot = (en.throwDir || 1) * Math.sin(tp * Math.PI) * 1.15;
+              } else if (en.atkAnimT > 0) {
+                const ap = 1 - (en.atkAnimT / 0.28);
+                lift = Math.sin(ap * Math.PI) * 5;
+                rot = (en.x >= player.x ? -1 : 1) * Math.sin(ap * Math.PI) * 0.22;
+              } else if (en.isRunning) {
+                lift = Math.abs(Math.sin(en.runPhase || 0)) * 3.2;
+                rot = Math.sin(en.runPhase || 0) * 0.08;
+              }
+
+              // Attack strike arc when rival lunges
+              if (en.atkAnimT > 0) {
+                const dir = en.x >= player.x ? -1 : 1;
+                ctx.save();
+                ctx.strokeStyle = 'rgba(251, 113, 133, 0.85)';
+                ctx.lineWidth = 2.5;
+                ctx.beginPath();
+                ctx.arc(en.x + dir * 8, en.y - 22, 22, dir > 0 ? -0.8 : Math.PI - 0.8, dir > 0 ? 0.8 : Math.PI + 0.8);
+                ctx.stroke();
+                ctx.restore();
+              }
+
+              ctx.save();
+              ctx.translate(Math.round(en.x), Math.round(en.y - lift));
+              if (rot !== 0) {
+                ctx.translate(0, -sz / 2);
+                ctx.rotate(rot);
+                ctx.translate(0, sz / 2);
+              }
+              if (en.x >= player.x) ctx.scale(-1, 1);
+              if (en.hitT > 0) ctx.filter = 'brightness(1.8)';
+              else if (en.windupT > 0) ctx.filter = 'drop-shadow(0 0 4px #FACC15)';
+              ctx.drawImage(im, sx, sy, 128, 128, -sz / 2, -sz + 4, sz, sz);
+              ctx.restore();
+              ctx.filter = 'none';
+            }
+
+            // Enemy HP bar
+            ctx.fillStyle = '#081425';
+            ctx.fillRect(en.x - 18, en.y - 58 * scale, 36, 4);
+            ctx.fillStyle = en.boss ? '#F1812B' : '#FB7185';
+            ctx.fillRect(en.x - 17, en.y - 58 * scale + 1, 34 * (en.hp / en.maxHp), 2);
+          }
+        });
+      });
+
+      function pushJudoka(actor, isPartner) {
+        queue.push({
+          y: actor.y,
+          fn: () => {
+            const kimonoFilter = isPartner ? 'hue-rotate(150deg) saturate(1.25)' : 'none';
+            // 4-Frame Quadro-por-Quadro Throw Sequence (O-Soto-Gari or Ippon-Seoi-Nage)!
+            const seqImg = (actor.ipponSeqSheet === 'osoto') ? imgs.melinaOsoto : imgs.melinaIppon;
+            if (actor.ipponSeqT > 0 && seqImg && seqImg.complete && seqImg.naturalWidth > 0) {
+              const elapsed = 0.96 - actor.ipponSeqT;
+              const frame = Math.min(3, Math.floor(elapsed / 0.24));
+              const sx = (frame % 2) * 128;
+              const sy = Math.floor(frame / 2) * 128;
+
+              ctx.fillStyle = 'rgba(0,0,0,0.48)';
+              ctx.beginPath();
+              ctx.ellipse(actor.x + (actor.facingLeft ? -10 : 10), actor.y + 2, 24, 9, 0, 0, Math.PI * 2);
+              ctx.fill();
+
+              if (frame === 3) {
+                const r = ((elapsed - 0.72) / 0.24) * 58;
+                ctx.strokeStyle = actor.ipponSeqSheet === 'osoto' ? 'rgba(45, 212, 191, 0.85)' : 'rgba(250, 204, 21, 0.85)';
+                ctx.lineWidth = 2.5;
+                ctx.beginPath();
+                ctx.ellipse(actor.x + (actor.facingLeft ? -14 : 14), actor.y + 1, Math.max(4, r), Math.max(2, r * 0.48), 0, 0, Math.PI * 2);
+                ctx.stroke();
+              }
+
+              ctx.save();
+              ctx.translate(Math.round(actor.x + (actor.facingLeft ? -8 : 8)), Math.round(actor.y));
+              if (actor.facingLeft) ctx.scale(-1, 1);
+              ctx.filter = kimonoFilter;
+              ctx.drawImage(seqImg, sx, sy, 128, 128, -36, -66, 72, 72);
+              ctx.restore();
+              ctx.filter = 'none';
+              return;
+            }
+
+            // Technique shockwave & directional motion arc during normal attack
+            if (actor.atkT > 0) {
+              const pRatio = 1 - (actor.atkT / (actor.atkMax || 0.5));
+              const r = pRatio * 52;
+              ctx.strokeStyle = actor.atkColor || 'rgba(229, 192, 123, 0.75)';
+              ctx.lineWidth = 2;
+              ctx.beginPath();
+              ctx.ellipse(actor.x, actor.y, r, r * 0.5, 0, 0, Math.PI * 2);
+              ctx.stroke();
+
+              if (pRatio >= 0.2) {
+                const dir = actor.facingLeft ? -1 : 1;
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, 1 - (pRatio - 0.2) * 1.25);
+                ctx.strokeStyle = actor.atkColor || '#E5C07B';
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.arc(actor.x + dir * 10, actor.y - 22, 24, dir > 0 ? -0.9 : Math.PI - 0.8, dir > 0 ? 0.8 : Math.PI + 0.9);
+                ctx.stroke();
+                ctx.restore();
+              }
+            }
+
+            ctx.fillStyle = 'rgba(0,0,0,0.4)';
+            ctx.beginPath();
+            ctx.ellipse(actor.x, actor.y + 2, 13, 6, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            if (actor.invuln <= 0 || Math.floor(actor.invuln * 16) % 2 === 0 || actor.thrownT > 0 || actor.isRolling) {
+              const isAtk = actor.atkT > 0;
+              const atkProgress = isAtk ? (1 - actor.atkT / (actor.atkMax || 0.5)) : 0;
+              const useMoveSheet = isAtk && atkProgress >= 0.20 && imgs.melinaMoves && imgs.melinaMoves.complete && imgs.melinaMoves.naturalWidth > 0;
+              const useRun = !isAtk && !actor.isRolling && actor.bowT <= 0 && actor.isMoving && imgs.melinaRun && imgs.melinaRun.complete && imgs.melinaRun.naturalWidth > 0;
+              const im = useMoveSheet ? imgs.melinaMoves : (useRun ? imgs.melinaRun : imgs.melina);
+              if (im && im.complete && im.naturalWidth > 0) {
+                let cell = 0;
+                let strideBob = 0;
+                let thrownRot = 0;
+                if (actor.thrownT > 0) {
+                  const tp = 1 - (actor.thrownT / 0.45);
+                  strideBob = -Math.sin(tp * Math.PI) * 20;
+                  thrownRot = actor.thrownDir * Math.sin(tp * Math.PI) * 1.25;
+                } else if (actor.isRolling) {
+                  cell = 1;
+                  strideBob = -4;
+                  thrownRot = actor.rollAngle;
+                } else if (useMoveSheet) {
+                  cell = actor.atkCell;
+                } else if (isAtk) {
+                  cell = 1;
+                } else if (actor.bowT > 0) {
+                  cell = 3;
+                } else if (useRun) {
+                  cell = Math.floor(actor.walkPhase) % 4;
+                  strideBob = -Math.abs(Math.sin(actor.walkPhase * Math.PI / 2)) * 2;
+                }
+                const sx = (cell % 2) * 128;
+                const sy = Math.floor(cell / 2) * 128;
+                ctx.save();
+                ctx.translate(Math.round(actor.x), Math.round(actor.y + strideBob));
+                if (thrownRot !== 0) {
+                  ctx.translate(0, -22);
+                  ctx.rotate(thrownRot);
+                  ctx.translate(0, 22);
+                }
+                if (actor.facingLeft) ctx.scale(-1, 1);
+                ctx.filter = kimonoFilter;
+                ctx.drawImage(im, sx, sy, 128, 128, -26, -48, 52, 52);
+                ctx.restore();
+                ctx.filter = 'none';
+              }
+            }
+
+            if (partner.active) {
+              ctx.fillStyle = isPartner ? '#F1812B' : '#38BDF8';
+              ctx.font = 'bold 6px "Press Start 2P", monospace';
+              ctx.textAlign = 'center';
+              ctx.fillText(isPartner ? 'P2' : 'P1', Math.round(actor.x), Math.round(actor.y - 52));
+            }
+          }
+        });
+      }
+
+      pushJudoka(player, false);
+      if (partner.active) {
+        pushJudoka(partner, true);
+      }
+
+      queue.sort((a, b) => a.y - b.y);
+      queue.forEach(item => item.fn());
+
+      // 4. Particles
+      particles.forEach(p => {
+        ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size);
+      });
+      ctx.globalAlpha = 1;
+
+      // 5. Floating Technique Names & Damage Callouts
+      floatTexts.forEach(ft => {
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, Math.min(1, ft.life / ft.maxLife * 1.4));
+        ctx.font = 'bold 8px "Press Start 2P", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#081425';
+        ctx.fillText(ft.text, Math.round(ft.x) + 1, Math.round(ft.y) + 1);
+        ctx.fillStyle = ft.color;
+        ctx.fillText(ft.text, Math.round(ft.x), Math.round(ft.y));
+        ctx.restore();
+      });
+    }
+
+    // PWA Install & Service Worker (for GitHub Pages hosting)
+    let deferredInstallPrompt = null;
+    window.addEventListener('beforeinstallprompt', e => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
+    window.addEventListener('appinstalled', () => {
+      deferredInstallPrompt = null;
+      const btn = document.getElementById('btn-install-app');
+      if (btn) btn.classList.add('hidden');
+    });
+    async function installWebApp() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        if (choice && choice.outcome === 'accepted') deferredInstallPrompt = null;
+      } else {
+        document.getElementById('install-modal').classList.remove('hidden');
+      }
+    }
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+
+    updateHUD();
+    let last = performance.now();
+    function loop(now) {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      update(dt);
+      render();
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  </script>
+
+
+</body></html>
